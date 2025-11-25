@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Arguments/Arguments.csproj" Id="613f54b9-fd3e-41f8-a20f-75e2f1388fe2" />
+  <Project Path="Exercise_Numbers/Exercise_Numbers.csproj" Id="be6d22b2-9746-462d-a343-97b9c1a53460" />
+  <Project Path="Numbers.UnitTests/Numbers.UnitTests.csproj" Id="504479e9-51dd-4a46-8d6a-2be4117e9150" />
+  <Project Path="Numbers/Numbers.csproj" Id="4db960fb-3642-4f66-8a77-ade44f6cab2c" />
+  <Project Path="Variables.UnitTests/Variables.UnitTests.csproj" Id="80d5a0f7-55b9-4ce4-9fc4-d4dfeba1f11f" />
+  <Project Path="Variables/Variables.csproj" Id="cc2a58da-f8e2-494a-9321-c2bf16953366" />
+  <Project Path="Vocabulary.UnitTests/Vocabulary.UnitTests.csproj" Id="8794bc3a-849e-438f-be3c-9510c827d4d8" />
+  <Project Path="Vocabulary/Vocabulary.csproj" />
+</Solution>
